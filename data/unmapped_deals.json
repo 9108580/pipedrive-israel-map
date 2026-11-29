@@ -3,30 +3,46 @@
     {
       "deal_id": 2831,
       "reason": "geocode_unavailable",
-      "attempts": 5,
+      "attempts": 6,
       "first_failed_at": "2026-11-22T14:22:46.780934+00:00",
-      "last_failed_at": "2026-11-26T16:41:40.388317+00:00",
+      "last_failed_at": "2026-11-29T15:18:50.165610+00:00",
       "previous_pin_preserved": false
     },
     {
       "deal_id": 2836,
       "reason": "geocode_unavailable",
-      "attempts": 2,
+      "attempts": 3,
       "first_failed_at": "2026-11-25T17:01:14.996305+00:00",
-      "last_failed_at": "2026-11-26T16:41:55.429182+00:00",
+      "last_failed_at": "2026-11-29T15:19:06.446684+00:00",
+      "previous_pin_preserved": false
+    },
+    {
+      "deal_id": 2841,
+      "reason": "geocode_unavailable",
+      "attempts": 1,
+      "first_failed_at": "2026-11-29T15:20:10.664307+00:00",
+      "last_failed_at": "2026-11-29T15:20:10.664307+00:00",
+      "previous_pin_preserved": false
+    },
+    {
+      "deal_id": 2842,
+      "reason": "building_service_unavailable",
+      "attempts": 1,
+      "first_failed_at": "2026-11-29T15:20:50.852664+00:00",
+      "last_failed_at": "2026-11-29T15:20:50.852664+00:00",
       "previous_pin_preserved": false
     }
   ],
-  "deferred_total": 2,
-  "generated_at": "2026-11-26T16:41:58.203341+00:00",
-  "crm_deals_total": 1260,
-  "crm_deals_mappable": 1257,
-  "map_pins": 1255,
+  "deferred_total": 4,
+  "generated_at": "2026-11-29T15:20:53.659124+00:00",
+  "crm_deals_total": 1266,
+  "crm_deals_mappable": 1264,
+  "map_pins": 1260,
   "sync": {
-    "added": 4,
+    "added": 5,
     "reused": 0,
-    "skipped": 1251,
-    "failed": 2
+    "skipped": 1255,
+    "failed": 4
   },
   "unmapped_no_person": [
     {
@@ -43,16 +59,9 @@
       "title": "בדיקה",
       "add_time": "2026-11-22 08:52:26",
       "reason": "person_has_no_address"
-    },
-    {
-      "deal_id": 2835,
-      "person_id": 2601,
-      "title": "ישי סלוצקי",
-      "add_time": "2026-11-23 15:53:07",
-      "reason": "person_has_no_address"
     }
   ],
-  "unmapped_total": 3,
+  "unmapped_total": 2,
   "note_he": "עסקאות בלי כתובת אצל איש הקשר לא יכולות להופיע במפה. מלאו כתובת ב־Pipedrive — הסריקה הבאה תוסיף אותן אוטומטית.",
   "note_ru": "Сделки без адреса у контакта не попадают на карту. Заполните адрес в Pipedrive — следующий sync добавит их сам."
 }

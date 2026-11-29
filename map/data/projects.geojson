@@ -26355,11 +26355,116 @@
         "approximate": true,
         "deal_id": 2838
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.4034996,
+          32.0739531
+        ]
+      },
+      "properties": {
+        "name": "Project 1266",
+        "project_number": 1266,
+        "address_type": "city",
+        "person_id": 2601,
+        "place": "מעלה אפרים",
+        "locality_id": "3608",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2835
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.61909908487648,
+          31.302492625676656
+        ]
+      },
+      "properties": {
+        "name": "Project 1267",
+        "project_number": 1267,
+        "address_type": "city",
+        "person_id": 2605,
+        "place": "אופקים",
+        "locality_id": "31",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2839
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.2035503,
+          31.2546409
+        ]
+      },
+      "properties": {
+        "name": "Project 1268",
+        "project_number": 1268,
+        "address_type": "city",
+        "person_id": 2606,
+        "place": "נוה צוף",
+        "locality_id": "3573",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2840
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.9708073,
+          32.1578045
+        ]
+      },
+      "properties": {
+        "name": "Project 1269",
+        "project_number": 1269,
+        "address_type": "city",
+        "person_id": 2609,
+        "place": "מתן",
+        "locality_id": "1315",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2843
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.2350677,
+          32.9757337
+        ]
+      },
+      "properties": {
+        "name": "Project 1270",
+        "project_number": 1270,
+        "address_type": "city",
+        "person_id": 2610,
+        "place": "יאנוח-ג'ת",
+        "locality_id": "1295",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2844
+      }
     }
   ],
   "crm_summary": {
-    "generated_at": "2026-11-26T16:41:58.203341+00:00",
-    "deals_total": 1260,
-    "without_address": 3
+    "generated_at": "2026-11-29T15:20:53.659124+00:00",
+    "deals_total": 1266,
+    "without_address": 2
   }
 }
