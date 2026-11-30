@@ -26460,11 +26460,74 @@
         "approximate": true,
         "deal_id": 2844
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.33566557626218,
+          32.64703265863596
+        ]
+      },
+      "properties": {
+        "name": "Project 1271",
+        "project_number": 1271,
+        "address_type": "city",
+        "person_id": 2608,
+        "place": "אחוזת ברק",
+        "locality_id": "1330",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2842
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.476961025652784,
+          32.47710906686579
+        ]
+      },
+      "properties": {
+        "name": "Project 1272",
+        "project_number": 1272,
+        "address_type": "city",
+        "person_id": 2611,
+        "place": "רשפים",
+        "locality_id": "437",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2845
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.80866241092727,
+          32.84410962591505
+        ]
+      },
+      "properties": {
+        "name": "Project 1273",
+        "project_number": 1273,
+        "address_type": "city",
+        "person_id": 2612,
+        "place": "מגשימים",
+        "locality_id": "722",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2846
+      }
     }
   ],
   "crm_summary": {
-    "generated_at": "2026-11-29T15:20:53.659124+00:00",
-    "deals_total": 1266,
+    "generated_at": "2026-11-30T18:49:59.343565+00:00",
+    "deals_total": 1268,
     "without_address": 2
   }
 }

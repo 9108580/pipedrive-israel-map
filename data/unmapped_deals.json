@@ -3,46 +3,38 @@
     {
       "deal_id": 2831,
       "reason": "geocode_unavailable",
-      "attempts": 6,
+      "attempts": 7,
       "first_failed_at": "2026-11-22T14:22:46.780934+00:00",
-      "last_failed_at": "2026-11-29T15:18:50.165610+00:00",
+      "last_failed_at": "2026-11-30T18:47:21.362767+00:00",
       "previous_pin_preserved": false
     },
     {
       "deal_id": 2836,
       "reason": "geocode_unavailable",
-      "attempts": 3,
+      "attempts": 4,
       "first_failed_at": "2026-11-25T17:01:14.996305+00:00",
-      "last_failed_at": "2026-11-29T15:19:06.446684+00:00",
+      "last_failed_at": "2026-11-30T18:47:36.300661+00:00",
       "previous_pin_preserved": false
     },
     {
       "deal_id": 2841,
       "reason": "geocode_unavailable",
-      "attempts": 1,
+      "attempts": 2,
       "first_failed_at": "2026-11-29T15:20:10.664307+00:00",
-      "last_failed_at": "2026-11-29T15:20:10.664307+00:00",
-      "previous_pin_preserved": false
-    },
-    {
-      "deal_id": 2842,
-      "reason": "building_service_unavailable",
-      "attempts": 1,
-      "first_failed_at": "2026-11-29T15:20:50.852664+00:00",
-      "last_failed_at": "2026-11-29T15:20:50.852664+00:00",
+      "last_failed_at": "2026-11-30T18:47:58.828585+00:00",
       "previous_pin_preserved": false
     }
   ],
-  "deferred_total": 4,
-  "generated_at": "2026-11-29T15:20:53.659124+00:00",
-  "crm_deals_total": 1266,
-  "crm_deals_mappable": 1264,
-  "map_pins": 1260,
+  "deferred_total": 3,
+  "generated_at": "2026-11-30T18:49:59.343565+00:00",
+  "crm_deals_total": 1268,
+  "crm_deals_mappable": 1266,
+  "map_pins": 1263,
   "sync": {
-    "added": 5,
+    "added": 3,
     "reused": 0,
-    "skipped": 1255,
-    "failed": 4
+    "skipped": 1260,
+    "failed": 3
   },
   "unmapped_no_person": [
     {

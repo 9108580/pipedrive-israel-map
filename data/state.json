@@ -1,5 +1,5 @@
 {
-  "next_project_number": 1271,
+  "next_project_number": 1274,
   "persons": {
     "9": {
       "person_id": 9,
@@ -39196,44 +39196,105 @@
       "locality_name": "יאנוח-ג'ת",
       "locality_source": "crm_raw",
       "locality_reason": ""
+    },
+    "2842": {
+      "deal_id": 2842,
+      "person_id": 2608,
+      "title": "רפאל גאון (אורלי גאון)",
+      "project_number": 1271,
+      "address": "Dvoranit St 2, Ahuzat Barak, Israel",
+      "lat": 32.64703265863596,
+      "lon": 35.33566557626218,
+      "address_type": "city",
+      "city_key": "מועצה אזורית עמק יזרעאל",
+      "geocode_display": "אחוזת ברק, מועצה אזורית עמק יזרעאל, נפת יזרעאל, מחוז הצפון, ישראל",
+      "snapped_to_building": true,
+      "location_precision": "settlement_approximate",
+      "location_source": "osm_building",
+      "error": null,
+      "address_raw": "דבורנית 2, אחוזת ברק, Israel",
+      "address_formatted": "Dvoranit St 2, Ahuzat Barak, Israel",
+      "crm_locality": "Ahuzat Barak",
+      "locality_id": "1330",
+      "locality_name": "אחוזת ברק",
+      "locality_source": "crm_raw",
+      "locality_reason": ""
+    },
+    "2845": {
+      "deal_id": 2845,
+      "person_id": 2611,
+      "title": "דהן והיאל",
+      "project_number": 1272,
+      "address": "Reshafim, Israel",
+      "lat": 32.47710906686579,
+      "lon": 35.476961025652784,
+      "address_type": "city",
+      "city_key": "מועצה אזורית עמק המעיינות",
+      "geocode_display": "רשפים, מועצה אזורית עמק המעיינות, נפת יזרעאל, מחוז הצפון, ישראל",
+      "snapped_to_building": true,
+      "location_precision": "settlement_approximate",
+      "location_source": "osm_building",
+      "error": null,
+      "address_raw": "רשפים, Israel",
+      "address_formatted": "Reshafim, Israel",
+      "crm_locality": "Reshafim",
+      "locality_id": "437",
+      "locality_name": "רשפים",
+      "locality_source": "crm_raw",
+      "locality_reason": ""
+    },
+    "2846": {
+      "deal_id": 2846,
+      "person_id": 2612,
+      "title": "דרור אורן הורן",
+      "project_number": 1273,
+      "address": "Magshimim, Israel",
+      "lat": 32.84410962591505,
+      "lon": 35.80866241092727,
+      "address_type": "city",
+      "city_key": "מועצה אזורית גולן",
+      "geocode_display": "רמת מגשימים, מועצה אזורית גולן, נפת רמת הגולן, מחוז הצפון, ישראל",
+      "snapped_to_building": true,
+      "location_precision": "settlement_approximate",
+      "location_source": "osm_building",
+      "error": null,
+      "address_raw": "מגשימים, Israel",
+      "address_formatted": "Magshimim, Israel",
+      "crm_locality": "Magshimim",
+      "locality_id": "722",
+      "locality_name": "מגשימים",
+      "locality_source": "crm_raw",
+      "locality_reason": ""
     }
   },
   "crm_summary": {
-    "generated_at": "2026-11-29T15:20:53.659124+00:00",
-    "deals_total": 1266,
+    "generated_at": "2026-11-30T18:49:59.343565+00:00",
+    "deals_total": 1268,
     "without_address": 2
   },
   "pending_deals": {
     "2831": {
       "deal_id": 2831,
       "reason": "geocode_unavailable",
-      "attempts": 6,
+      "attempts": 7,
       "first_failed_at": "2026-11-22T14:22:46.780934+00:00",
-      "last_failed_at": "2026-11-29T15:18:50.165610+00:00",
+      "last_failed_at": "2026-11-30T18:47:21.362767+00:00",
       "previous_pin_preserved": false
     },
     "2836": {
       "deal_id": 2836,
       "reason": "geocode_unavailable",
-      "attempts": 3,
+      "attempts": 4,
       "first_failed_at": "2026-11-25T17:01:14.996305+00:00",
-      "last_failed_at": "2026-11-29T15:19:06.446684+00:00",
+      "last_failed_at": "2026-11-30T18:47:36.300661+00:00",
       "previous_pin_preserved": false
     },
     "2841": {
       "deal_id": 2841,
       "reason": "geocode_unavailable",
-      "attempts": 1,
+      "attempts": 2,
       "first_failed_at": "2026-11-29T15:20:10.664307+00:00",
-      "last_failed_at": "2026-11-29T15:20:10.664307+00:00",
-      "previous_pin_preserved": false
-    },
-    "2842": {
-      "deal_id": 2842,
-      "reason": "building_service_unavailable",
-      "attempts": 1,
-      "first_failed_at": "2026-11-29T15:20:50.852664+00:00",
-      "last_failed_at": "2026-11-29T15:20:50.852664+00:00",
+      "last_failed_at": "2026-11-30T18:47:58.828585+00:00",
       "previous_pin_preserved": false
     }
   }
