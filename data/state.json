@@ -1,5 +1,5 @@
 {
-  "next_project_number": 1274,
+  "next_project_number": 1276,
   "persons": {
     "9": {
       "person_id": 9,
@@ -38604,9 +38604,9 @@
       "person_id": 2585,
       "title": "בן כנען פטרידס ענת",
       "project_number": 1245,
-      "address": "Gan Yoshiya, Israel",
-      "lat": 32.35463945,
-      "lon": 34.9977578,
+      "address": "Ha-Gai St, Gan Yoshiya, Israel",
+      "lat": 32.35482795502761,
+      "lon": 34.997843630419574,
       "address_type": "city",
       "city_key": "גן יאשיה",
       "geocode_display": "גן יאשיה, מועצה אזורית עמק חפר, נפת השרון, מחוז המרכז, ישראל",
@@ -38614,8 +38614,8 @@
       "location_precision": "settlement_approximate",
       "location_source": "osm_building",
       "error": null,
-      "address_raw": "גן יאשיה, Israel",
-      "address_formatted": "Gan Yoshiya, Israel",
+      "address_raw": "רחוב הגיא 1, גן יאשיה, Israel",
+      "address_formatted": "Ha-Gai St, Gan Yoshiya, Israel",
       "crm_locality": "Gan Yoshiya",
       "locality_id": "734",
       "locality_name": "גן יאשיה",
@@ -39265,36 +39265,82 @@
       "locality_name": "מגשימים",
       "locality_source": "crm_raw",
       "locality_reason": ""
+    },
+    "2847": {
+      "deal_id": 2847,
+      "person_id": 2613,
+      "title": "סבג דביר",
+      "project_number": 1274,
+      "address": "Ofakim, Israel",
+      "lat": 31.30141665,
+      "lon": 34.62272375,
+      "address_type": "city",
+      "city_key": "אופקים",
+      "geocode_display": "אופקים, נפת באר שבע, מחוז הדרום, ישראל",
+      "snapped_to_building": true,
+      "location_precision": "settlement_approximate",
+      "location_source": "osm_building",
+      "error": null,
+      "address_raw": "אופקים, Israel",
+      "address_formatted": "Ofakim, Israel",
+      "crm_locality": "Ofakim",
+      "locality_id": "31",
+      "locality_name": "אופקים",
+      "locality_source": "crm_raw",
+      "locality_reason": ""
+    },
+    "2848": {
+      "deal_id": 2848,
+      "person_id": 2614,
+      "title": "אלבז מאור",
+      "project_number": 1275,
+      "address": "Har Tsiyon St 22, Qiryat Shemona, Israel",
+      "lat": 33.2270888,
+      "lon": 35.570384,
+      "address_type": "city",
+      "city_key": "קרית שמונה",
+      "geocode_display": "קרית שמונה, נפת צפת, מחוז הצפון, ישראל",
+      "snapped_to_building": true,
+      "location_precision": "settlement_approximate",
+      "location_source": "microsoft_footprint",
+      "error": null,
+      "address_raw": "הר ציון 22, קרית שמונה, Israel",
+      "address_formatted": "Har Tsiyon St 22, Qiryat Shemona, Israel",
+      "crm_locality": "Qiryat Shemona",
+      "locality_id": "2800",
+      "locality_name": "קרית שמונה",
+      "locality_source": "crm_raw",
+      "locality_reason": ""
     }
   },
   "crm_summary": {
-    "generated_at": "2026-11-30T18:49:59.343565+00:00",
-    "deals_total": 1268,
+    "generated_at": "2026-12-02T01:47:05.995266+00:00",
+    "deals_total": 1270,
     "without_address": 2
   },
   "pending_deals": {
     "2831": {
       "deal_id": 2831,
       "reason": "geocode_unavailable",
-      "attempts": 7,
+      "attempts": 8,
       "first_failed_at": "2026-11-22T14:22:46.780934+00:00",
-      "last_failed_at": "2026-11-30T18:47:21.362767+00:00",
+      "last_failed_at": "2026-12-02T01:45:43.514842+00:00",
       "previous_pin_preserved": false
     },
     "2836": {
       "deal_id": 2836,
       "reason": "geocode_unavailable",
-      "attempts": 4,
+      "attempts": 5,
       "first_failed_at": "2026-11-25T17:01:14.996305+00:00",
-      "last_failed_at": "2026-11-30T18:47:36.300661+00:00",
+      "last_failed_at": "2026-12-02T01:45:58.829580+00:00",
       "previous_pin_preserved": false
     },
     "2841": {
       "deal_id": 2841,
       "reason": "geocode_unavailable",
-      "attempts": 2,
+      "attempts": 3,
       "first_failed_at": "2026-11-29T15:20:10.664307+00:00",
-      "last_failed_at": "2026-11-30T18:47:58.828585+00:00",
+      "last_failed_at": "2026-12-02T01:46:21.444939+00:00",
       "previous_pin_preserved": false
     }
   }

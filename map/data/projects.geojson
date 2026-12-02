@@ -25920,8 +25920,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          34.9977578,
-          32.35463945
+          34.997843630419574,
+          32.35482795502761
         ]
       },
       "properties": {
@@ -26523,11 +26523,53 @@
         "approximate": true,
         "deal_id": 2846
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.62272375,
+          31.30141665
+        ]
+      },
+      "properties": {
+        "name": "Project 1274",
+        "project_number": 1274,
+        "address_type": "city",
+        "person_id": 2613,
+        "place": "אופקים",
+        "locality_id": "31",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2847
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.570384,
+          33.2270888
+        ]
+      },
+      "properties": {
+        "name": "Project 1275",
+        "project_number": 1275,
+        "address_type": "city",
+        "person_id": 2614,
+        "place": "קרית שמונה",
+        "locality_id": "2800",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2848
+      }
     }
   ],
   "crm_summary": {
-    "generated_at": "2026-11-30T18:49:59.343565+00:00",
-    "deals_total": 1268,
+    "generated_at": "2026-12-02T01:47:05.995266+00:00",
+    "deals_total": 1270,
     "without_address": 2
   }
 }
