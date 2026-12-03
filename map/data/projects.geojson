@@ -26565,11 +26565,116 @@
         "approximate": true,
         "deal_id": 2848
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.1753837,
+          32.7959129
+        ]
+      },
+      "properties": {
+        "name": "Project 1276",
+        "project_number": 1276,
+        "address_type": "city",
+        "person_id": 2615,
+        "place": "שפרעם",
+        "locality_id": "8800",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2849
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.1648868,
+          32.9632046
+        ]
+      },
+      "properties": {
+        "name": "Project 1277",
+        "project_number": 1277,
+        "address_type": "city",
+        "person_id": 2616,
+        "place": "אבו סנאן",
+        "locality_id": "473",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2850
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.3996083,
+          32.8300396
+        ]
+      },
+      "properties": {
+        "name": "Project 1278",
+        "project_number": 1278,
+        "address_type": "city",
+        "person_id": 2617,
+        "place": "עיילבון",
+        "locality_id": "530",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2851
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.401939,
+          32.8336512
+        ]
+      },
+      "properties": {
+        "name": "Project 1279",
+        "project_number": 1279,
+        "address_type": "city",
+        "person_id": 2618,
+        "place": "עיילבון",
+        "locality_id": "530",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2852
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.9677259,
+          32.1509095
+        ]
+      },
+      "properties": {
+        "name": "Project 1280",
+        "project_number": 1280,
+        "address_type": "city",
+        "person_id": 2619,
+        "place": "מתן",
+        "locality_id": "1315",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2853
+      }
     }
   ],
   "crm_summary": {
-    "generated_at": "2026-12-02T01:47:05.995266+00:00",
-    "deals_total": 1270,
+    "generated_at": "2026-12-03T06:41:54.146764+00:00",
+    "deals_total": 1275,
     "without_address": 2
   }
 }
