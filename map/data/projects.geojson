@@ -26670,11 +26670,200 @@
         "approximate": true,
         "deal_id": 2853
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.3544801,
+          33.0171529
+        ]
+      },
+      "properties": {
+        "name": "Project 1281",
+        "project_number": 1281,
+        "address_type": "city",
+        "person_id": 2620,
+        "place": "חורפיש",
+        "locality_id": "496",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2854
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.3467587,
+          32.8547479
+        ]
+      },
+      "properties": {
+        "name": "Project 1282",
+        "project_number": 1282,
+        "address_type": "city",
+        "person_id": 2621,
+        "place": "דייר חנא",
+        "locality_id": "492",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2855
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.5023342,
+          32.7011536
+        ]
+      },
+      "properties": {
+        "name": "Project 1283",
+        "project_number": 1283,
+        "address_type": "city",
+        "person_id": 2623,
+        "place": "בית ג'ן",
+        "locality_id": "480",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2857
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.1793722,
+          32.8152803
+        ]
+      },
+      "properties": {
+        "name": "Project 1284",
+        "project_number": 1284,
+        "address_type": "city",
+        "person_id": 2624,
+        "place": "שפרעם",
+        "locality_id": "8800",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2858
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.3398,
+          32.7449467
+        ]
+      },
+      "properties": {
+        "name": "Project 1285",
+        "project_number": 1285,
+        "address_type": "city",
+        "person_id": 2625,
+        "place": "כפר כנא",
+        "locality_id": "509",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2859
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.1592328,
+          32.9589691
+        ]
+      },
+      "properties": {
+        "name": "Project 1286",
+        "project_number": 1286,
+        "address_type": "city",
+        "person_id": 2626,
+        "place": "כפר יאסיף",
+        "locality_id": "507",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2860
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.1610265,
+          32.9537139
+        ]
+      },
+      "properties": {
+        "name": "Project 1287",
+        "project_number": 1287,
+        "address_type": "city",
+        "person_id": 2627,
+        "place": "כפר יאסיף",
+        "locality_id": "507",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2861
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.2688622,
+          33.0034951
+        ]
+      },
+      "properties": {
+        "name": "Project 1288",
+        "project_number": 1288,
+        "address_type": "city",
+        "person_id": 2628,
+        "place": "מעלות-תרשיחא",
+        "locality_id": "1063",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2862
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.8594857,
+          32.345703
+        ]
+      },
+      "properties": {
+        "name": "Project 1289",
+        "project_number": 1289,
+        "address_type": "city",
+        "person_id": 2629,
+        "place": "נתניה",
+        "locality_id": "7400",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2863
+      }
     }
   ],
   "crm_summary": {
-    "generated_at": "2026-12-03T06:41:54.146764+00:00",
-    "deals_total": 1275,
+    "generated_at": "2026-12-06T15:27:40.623207+00:00",
+    "deals_total": 1285,
     "without_address": 2
   }
 }
