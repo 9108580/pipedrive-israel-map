@@ -26859,11 +26859,95 @@
         "approximate": true,
         "deal_id": 2863
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.9664536,
+          32.4816105
+        ]
+      },
+      "properties": {
+        "name": "Project 1290",
+        "project_number": 1290,
+        "address_type": "city",
+        "person_id": 2630,
+        "place": "ניר ישראל",
+        "locality_id": "699",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2864
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.2494461,
+          32.9835946
+        ]
+      },
+      "properties": {
+        "name": "Project 1291",
+        "project_number": 1291,
+        "address_type": "city",
+        "person_id": 2587,
+        "place": "יאנוח-ג'ת",
+        "locality_id": "1295",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2865
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.9799882,
+          32.4652321
+        ]
+      },
+      "properties": {
+        "name": "Project 1292",
+        "project_number": 1292,
+        "address_type": "city",
+        "person_id": 2631,
+        "place": "פרדס חנה-כרכור",
+        "locality_id": "7800",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2866
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.869529,
+          32.332569
+        ]
+      },
+      "properties": {
+        "name": "Project 1293",
+        "project_number": 1293,
+        "address_type": "city",
+        "person_id": 2633,
+        "place": "נתניה",
+        "locality_id": "7400",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2868
+      }
     }
   ],
   "crm_summary": {
-    "generated_at": "2026-12-06T15:27:40.623207+00:00",
-    "deals_total": 1285,
+    "generated_at": "2026-12-07T18:53:14.957329+00:00",
+    "deals_total": 1290,
     "without_address": 2
   }
 }

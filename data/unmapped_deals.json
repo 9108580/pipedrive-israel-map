@@ -3,46 +3,54 @@
     {
       "deal_id": 2831,
       "reason": "geocode_unavailable",
-      "attempts": 10,
+      "attempts": 11,
       "first_failed_at": "2026-11-22T14:22:46.780934+00:00",
-      "last_failed_at": "2026-12-06T15:26:43.714633+00:00",
+      "last_failed_at": "2026-12-07T18:51:23.113935+00:00",
       "previous_pin_preserved": false
     },
     {
       "deal_id": 2836,
       "reason": "geocode_unavailable",
-      "attempts": 7,
+      "attempts": 8,
       "first_failed_at": "2026-11-25T17:01:14.996305+00:00",
-      "last_failed_at": "2026-12-06T15:26:58.729122+00:00",
+      "last_failed_at": "2026-12-07T18:51:38.329706+00:00",
       "previous_pin_preserved": false
     },
     {
       "deal_id": 2841,
       "reason": "geocode_unavailable",
-      "attempts": 5,
+      "attempts": 6,
       "first_failed_at": "2026-11-29T15:20:10.664307+00:00",
-      "last_failed_at": "2026-12-06T15:27:21.457791+00:00",
+      "last_failed_at": "2026-12-07T18:52:00.776367+00:00",
       "previous_pin_preserved": false
     },
     {
       "deal_id": 2856,
       "reason": "building_service_unavailable",
-      "attempts": 1,
+      "attempts": 2,
       "first_failed_at": "2026-12-06T15:27:32.504213+00:00",
-      "last_failed_at": "2026-12-06T15:27:32.504213+00:00",
+      "last_failed_at": "2026-12-07T18:53:10.144302+00:00",
+      "previous_pin_preserved": false
+    },
+    {
+      "deal_id": 2867,
+      "reason": "building_service_unavailable",
+      "attempts": 1,
+      "first_failed_at": "2026-12-07T18:53:12.752131+00:00",
+      "last_failed_at": "2026-12-07T18:53:12.752131+00:00",
       "previous_pin_preserved": false
     }
   ],
-  "deferred_total": 4,
-  "generated_at": "2026-12-06T15:27:40.623207+00:00",
-  "crm_deals_total": 1285,
-  "crm_deals_mappable": 1283,
-  "map_pins": 1279,
+  "deferred_total": 5,
+  "generated_at": "2026-12-07T18:53:14.957329+00:00",
+  "crm_deals_total": 1290,
+  "crm_deals_mappable": 1288,
+  "map_pins": 1283,
   "sync": {
-    "added": 9,
-    "reused": 0,
-    "skipped": 1270,
-    "failed": 4
+    "added": 4,
+    "reused": 1,
+    "skipped": 1279,
+    "failed": 5
   },
   "unmapped_no_person": [
     {
