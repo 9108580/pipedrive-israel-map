@@ -26943,11 +26943,179 @@
         "approximate": true,
         "deal_id": 2868
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.2610976,
+          33.0014096
+        ]
+      },
+      "properties": {
+        "name": "Project 1294",
+        "project_number": 1294,
+        "address_type": "city",
+        "person_id": 2634,
+        "place": "כפר ורדים",
+        "locality_id": "1263",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2869
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.1688614,
+          32.7663941
+        ]
+      },
+      "properties": {
+        "name": "Project 1295",
+        "project_number": 1295,
+        "address_type": "city",
+        "person_id": 2635,
+        "place": "עדי",
+        "locality_id": "1199",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2870
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.3428079,
+          32.9423778
+        ]
+      },
+      "properties": {
+        "name": "Project 1296",
+        "project_number": 1296,
+        "address_type": "city",
+        "person_id": 2636,
+        "place": "סאג'ור",
+        "locality_id": "525",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2871
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.2474395,
+          32.9817394
+        ]
+      },
+      "properties": {
+        "name": "Project 1297",
+        "project_number": 1297,
+        "address_type": "city",
+        "person_id": 2640,
+        "place": "יאנוח-ג'ת",
+        "locality_id": "1295",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2875
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.1825238,
+          32.9382251
+        ]
+      },
+      "properties": {
+        "name": "Project 1298",
+        "project_number": 1298,
+        "address_type": "city",
+        "person_id": 2641,
+        "place": "ג'ולס",
+        "locality_id": "485",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2876
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.1828506,
+          32.9496939
+        ]
+      },
+      "properties": {
+        "name": "Project 1299",
+        "project_number": 1299,
+        "address_type": "city",
+        "person_id": 2642,
+        "place": "ג'ולס",
+        "locality_id": "485",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2877
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.1881315,
+          32.9443659
+        ]
+      },
+      "properties": {
+        "name": "Project 1300",
+        "project_number": 1300,
+        "address_type": "city",
+        "person_id": 2643,
+        "place": "ג'ולס",
+        "locality_id": "485",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2878
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.0547756,
+          32.7165332
+        ]
+      },
+      "properties": {
+        "name": "Project 1301",
+        "project_number": 1301,
+        "address_type": "city",
+        "person_id": 2644,
+        "place": "עספיא",
+        "locality_id": "534",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2879
+      }
     }
   ],
   "crm_summary": {
-    "generated_at": "2026-12-07T18:53:14.957329+00:00",
-    "deals_total": 1290,
-    "without_address": 2
+    "generated_at": "2026-12-08T17:56:22.093114+00:00",
+    "deals_total": 1301,
+    "without_address": 5
   }
 }
