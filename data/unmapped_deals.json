@@ -3,54 +3,38 @@
     {
       "deal_id": 2831,
       "reason": "geocode_unavailable",
-      "attempts": 12,
+      "attempts": 13,
       "first_failed_at": "2026-11-22T14:22:46.780934+00:00",
-      "last_failed_at": "2026-12-08T17:55:21.814894+00:00",
+      "last_failed_at": "2026-12-09T20:18:04.146420+00:00",
       "previous_pin_preserved": false
     },
     {
       "deal_id": 2836,
       "reason": "geocode_unavailable",
-      "attempts": 9,
+      "attempts": 10,
       "first_failed_at": "2026-11-25T17:01:14.996305+00:00",
-      "last_failed_at": "2026-12-08T17:55:37.087943+00:00",
+      "last_failed_at": "2026-12-09T20:18:19.436594+00:00",
       "previous_pin_preserved": false
     },
     {
       "deal_id": 2841,
       "reason": "geocode_unavailable",
-      "attempts": 7,
+      "attempts": 8,
       "first_failed_at": "2026-11-29T15:20:10.664307+00:00",
-      "last_failed_at": "2026-12-08T17:55:59.765344+00:00",
-      "previous_pin_preserved": false
-    },
-    {
-      "deal_id": 2856,
-      "reason": "building_service_unavailable",
-      "attempts": 3,
-      "first_failed_at": "2026-12-06T15:27:32.504213+00:00",
-      "last_failed_at": "2026-12-08T17:56:10.991417+00:00",
-      "previous_pin_preserved": false
-    },
-    {
-      "deal_id": 2867,
-      "reason": "building_service_unavailable",
-      "attempts": 2,
-      "first_failed_at": "2026-12-07T18:53:12.752131+00:00",
-      "last_failed_at": "2026-12-08T17:56:11.245640+00:00",
+      "last_failed_at": "2026-12-09T20:18:42.028313+00:00",
       "previous_pin_preserved": false
     }
   ],
-  "deferred_total": 5,
-  "generated_at": "2026-12-08T17:56:22.093114+00:00",
-  "crm_deals_total": 1301,
-  "crm_deals_mappable": 1296,
-  "map_pins": 1291,
+  "deferred_total": 3,
+  "generated_at": "2026-12-09T20:20:44.258509+00:00",
+  "crm_deals_total": 1305,
+  "crm_deals_mappable": 1300,
+  "map_pins": 1297,
   "sync": {
-    "added": 8,
+    "added": 6,
     "reused": 0,
-    "skipped": 1283,
-    "failed": 5
+    "skipped": 1291,
+    "failed": 3
   },
   "unmapped_no_person": [
     {
@@ -69,13 +53,6 @@
       "reason": "person_has_no_address"
     },
     {
-      "deal_id": 2872,
-      "person_id": 2637,
-      "title": "אספוב אילן",
-      "add_time": "2026-12-08 08:05:49",
-      "reason": "person_has_no_address"
-    },
-    {
       "deal_id": 2873,
       "person_id": 2638,
       "title": "אדומים סולאר בע\"מ",
@@ -83,10 +60,17 @@
       "reason": "person_has_no_address"
     },
     {
-      "deal_id": 2874,
-      "person_id": 2639,
-      "title": "דרור גביש",
-      "add_time": "2026-12-08 09:56:33",
+      "deal_id": 2880,
+      "person_id": 2645,
+      "title": "גרליץ רון",
+      "add_time": "2026-12-09 05:44:31",
+      "reason": "person_has_no_address"
+    },
+    {
+      "deal_id": 2881,
+      "person_id": 2646,
+      "title": "עדי איתן",
+      "add_time": "2026-12-09 07:38:44",
       "reason": "person_has_no_address"
     }
   ],

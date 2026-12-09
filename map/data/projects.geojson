@@ -27111,11 +27111,137 @@
         "approximate": true,
         "deal_id": 2879
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.93558710638212,
+          32.51907716633417
+        ]
+      },
+      "properties": {
+        "name": "Project 1302",
+        "project_number": 1302,
+        "address_type": "city",
+        "person_id": 2622,
+        "place": "בנימינה-גבעת עדה",
+        "locality_id": "9800",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2856
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.74143183892198,
+          32.011880437582555
+        ]
+      },
+      "properties": {
+        "name": "Project 1303",
+        "project_number": 1303,
+        "address_type": "city",
+        "person_id": 2632,
+        "place": "חולון",
+        "locality_id": "6600",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2867
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.0928388,
+          32.9241052
+        ]
+      },
+      "properties": {
+        "name": "Project 1304",
+        "project_number": 1304,
+        "address_type": "city",
+        "person_id": 2637,
+        "place": "עכו",
+        "locality_id": "7600",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2872
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6197087,
+          33.2177855
+        ]
+      },
+      "properties": {
+        "name": "Project 1305",
+        "project_number": 1305,
+        "address_type": "city",
+        "person_id": 2639,
+        "place": "הגושרים",
+        "locality_id": "356",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2874
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.2577819,
+          32.9953789
+        ]
+      },
+      "properties": {
+        "name": "Project 1306",
+        "project_number": 1306,
+        "address_type": "city",
+        "person_id": 2647,
+        "place": "כפר ורדים",
+        "locality_id": "1263",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2882
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.47389592013971,
+          32.48125848182129
+        ]
+      },
+      "properties": {
+        "name": "Project 1307",
+        "project_number": 1307,
+        "address_type": "city",
+        "person_id": 2648,
+        "place": "רשפים",
+        "locality_id": "437",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2883
+      }
     }
   ],
   "crm_summary": {
-    "generated_at": "2026-12-08T17:56:22.093114+00:00",
-    "deals_total": 1301,
+    "generated_at": "2026-12-09T20:20:44.258509+00:00",
+    "deals_total": 1305,
     "without_address": 5
   }
 }
