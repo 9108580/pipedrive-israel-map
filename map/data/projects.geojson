@@ -27237,11 +27237,200 @@
         "approximate": true,
         "deal_id": 2883
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.9377802,
+          31.6763014
+        ]
+      },
+      "properties": {
+        "name": "Project 1308",
+        "project_number": 1308,
+        "address_type": "city",
+        "person_id": 2645,
+        "place": "שריגים (לי-און)",
+        "locality_id": "1114",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2880
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.478693957822664,
+          32.474332879712634
+        ]
+      },
+      "properties": {
+        "name": "Project 1309",
+        "project_number": 1309,
+        "address_type": "city",
+        "person_id": 2646,
+        "place": "רשפים",
+        "locality_id": "437",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2881
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.478495027356736,
+          32.48119432538911
+        ]
+      },
+      "properties": {
+        "name": "Project 1310",
+        "project_number": 1310,
+        "address_type": "city",
+        "person_id": 2649,
+        "place": "רשפים",
+        "locality_id": "437",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2884
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.3502599,
+          33.01853
+        ]
+      },
+      "properties": {
+        "name": "Project 1311",
+        "project_number": 1311,
+        "address_type": "city",
+        "person_id": 2650,
+        "place": "חורפיש",
+        "locality_id": "496",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2885
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7954727,
+          31.2482233
+        ]
+      },
+      "properties": {
+        "name": "Project 1312",
+        "project_number": 1312,
+        "address_type": "city",
+        "person_id": 2651,
+        "place": "באר שבע",
+        "locality_id": "9000",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2886
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.0478334,
+          32.6963481
+        ]
+      },
+      "properties": {
+        "name": "Project 1313",
+        "project_number": 1313,
+        "address_type": "city",
+        "person_id": 2652,
+        "place": "דאלית אל-כרמל",
+        "locality_id": "494",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2887
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.475050810569414,
+          32.482619908026145
+        ]
+      },
+      "properties": {
+        "name": "Project 1314",
+        "project_number": 1314,
+        "address_type": "city",
+        "person_id": 2653,
+        "place": "רשפים",
+        "locality_id": "437",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2888
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.84098077999282,
+          31.85877920470335
+        ]
+      },
+      "properties": {
+        "name": "Project 1315",
+        "project_number": 1315,
+        "address_type": "city",
+        "person_id": 2654,
+        "place": "מזכרת בתיה",
+        "locality_id": "28",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.514161,
+          32.9670362
+        ]
+      },
+      "properties": {
+        "name": "Project 1316",
+        "project_number": 1316,
+        "address_type": "city",
+        "person_id": 2655,
+        "place": "צפת",
+        "locality_id": "8000",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2890
+      }
     }
   ],
   "crm_summary": {
-    "generated_at": "2026-12-09T20:20:44.258509+00:00",
-    "deals_total": 1305,
-    "without_address": 5
+    "generated_at": "2026-12-10T22:16:00.639993+00:00",
+    "deals_total": 1312,
+    "without_address": 3
   }
 }

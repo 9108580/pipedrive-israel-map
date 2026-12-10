@@ -3,37 +3,37 @@
     {
       "deal_id": 2831,
       "reason": "geocode_unavailable",
-      "attempts": 13,
+      "attempts": 14,
       "first_failed_at": "2026-11-22T14:22:46.780934+00:00",
-      "last_failed_at": "2026-12-09T20:18:04.146420+00:00",
+      "last_failed_at": "2026-12-10T22:13:04.837884+00:00",
       "previous_pin_preserved": false
     },
     {
       "deal_id": 2836,
       "reason": "geocode_unavailable",
-      "attempts": 10,
+      "attempts": 11,
       "first_failed_at": "2026-11-25T17:01:14.996305+00:00",
-      "last_failed_at": "2026-12-09T20:18:19.436594+00:00",
+      "last_failed_at": "2026-12-10T22:13:19.880950+00:00",
       "previous_pin_preserved": false
     },
     {
       "deal_id": 2841,
       "reason": "geocode_unavailable",
-      "attempts": 8,
+      "attempts": 9,
       "first_failed_at": "2026-11-29T15:20:10.664307+00:00",
-      "last_failed_at": "2026-12-09T20:18:42.028313+00:00",
+      "last_failed_at": "2026-12-10T22:13:43.643483+00:00",
       "previous_pin_preserved": false
     }
   ],
   "deferred_total": 3,
-  "generated_at": "2026-12-09T20:20:44.258509+00:00",
-  "crm_deals_total": 1305,
-  "crm_deals_mappable": 1300,
-  "map_pins": 1297,
+  "generated_at": "2026-12-10T22:16:00.639993+00:00",
+  "crm_deals_total": 1312,
+  "crm_deals_mappable": 1309,
+  "map_pins": 1306,
   "sync": {
-    "added": 6,
+    "added": 9,
     "reused": 0,
-    "skipped": 1291,
+    "skipped": 1297,
     "failed": 3
   },
   "unmapped_no_person": [
@@ -58,23 +58,9 @@
       "title": "אדומים סולאר בע\"מ",
       "add_time": "2026-12-08 08:23:05",
       "reason": "person_has_no_address"
-    },
-    {
-      "deal_id": 2880,
-      "person_id": 2645,
-      "title": "גרליץ רון",
-      "add_time": "2026-12-09 05:44:31",
-      "reason": "person_has_no_address"
-    },
-    {
-      "deal_id": 2881,
-      "person_id": 2646,
-      "title": "עדי איתן",
-      "add_time": "2026-12-09 07:38:44",
-      "reason": "person_has_no_address"
     }
   ],
-  "unmapped_total": 5,
+  "unmapped_total": 3,
   "note_he": "עסקאות בלי כתובת אצל איש הקשר לא יכולות להופיע במפה. מלאו כתובת ב־Pipedrive — הסריקה הבאה תוסיף אותן אוטומטית.",
   "note_ru": "Сделки без адреса у контакта не попадают на карту. Заполните адрес в Pipedrive — следующий sync добавит их сам."
 }
