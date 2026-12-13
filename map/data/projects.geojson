@@ -27426,11 +27426,53 @@
         "approximate": true,
         "deal_id": 2890
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.1856147,
+          32.9460541
+        ]
+      },
+      "properties": {
+        "name": "Project 1317",
+        "project_number": 1317,
+        "address_type": "city",
+        "person_id": 2656,
+        "place": "ג'ולס",
+        "locality_id": "485",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2891
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.5673095,
+          33.2103933
+        ]
+      },
+      "properties": {
+        "name": "Project 1318",
+        "project_number": 1318,
+        "address_type": "city",
+        "person_id": 2657,
+        "place": "קרית שמונה",
+        "locality_id": "2800",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2892
+      }
     }
   ],
   "crm_summary": {
-    "generated_at": "2026-12-10T22:16:00.639993+00:00",
-    "deals_total": 1312,
+    "generated_at": "2026-12-13T21:08:28.270046+00:00",
+    "deals_total": 1314,
     "without_address": 3
   }
 }

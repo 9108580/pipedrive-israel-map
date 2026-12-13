@@ -1,5 +1,5 @@
 {
-  "next_project_number": 1317,
+  "next_project_number": 1319,
   "persons": {
     "9": {
       "person_id": 9,
@@ -40254,36 +40254,82 @@
       "locality_name": "צפת",
       "locality_source": "crm_raw",
       "locality_reason": ""
+    },
+    "2891": {
+      "deal_id": 2891,
+      "person_id": 2656,
+      "title": "פאח'רה קאסם חוסין",
+      "project_number": 1317,
+      "address": "Julis, Israel",
+      "lat": 32.9460541,
+      "lon": 35.1856147,
+      "address_type": "city",
+      "city_key": "جولس",
+      "geocode_display": "جولس, נפת עכו, מחוז הצפון, ישראל",
+      "snapped_to_building": true,
+      "location_precision": "settlement_approximate",
+      "location_source": "microsoft_footprint",
+      "error": null,
+      "address_raw": "ג'וליס, Israel",
+      "address_formatted": "Julis, Israel",
+      "crm_locality": "Julis",
+      "locality_id": "485",
+      "locality_name": "ג'ולס",
+      "locality_source": "crm_raw",
+      "locality_reason": ""
+    },
+    "2892": {
+      "deal_id": 2892,
+      "person_id": 2657,
+      "title": "נוגה לוי",
+      "project_number": 1318,
+      "address": "Nof Hahermon St 8, Qiryat Shemona, Israel",
+      "lat": 33.2103933,
+      "lon": 35.5673095,
+      "address_type": "city",
+      "city_key": "קרית שמונה",
+      "geocode_display": "קרית שמונה, נפת צפת, מחוז הצפון, ישראל",
+      "snapped_to_building": true,
+      "location_precision": "settlement_approximate",
+      "location_source": "microsoft_footprint",
+      "error": null,
+      "address_raw": "נוף חרמון 8, קרית שמונה, Israel",
+      "address_formatted": "Nof Hahermon St 8, Qiryat Shemona, Israel",
+      "crm_locality": "Qiryat Shemona",
+      "locality_id": "2800",
+      "locality_name": "קרית שמונה",
+      "locality_source": "crm_raw",
+      "locality_reason": ""
     }
   },
   "crm_summary": {
-    "generated_at": "2026-12-10T22:16:00.639993+00:00",
-    "deals_total": 1312,
+    "generated_at": "2026-12-13T21:08:28.270046+00:00",
+    "deals_total": 1314,
     "without_address": 3
   },
   "pending_deals": {
     "2831": {
       "deal_id": 2831,
       "reason": "geocode_unavailable",
-      "attempts": 14,
+      "attempts": 15,
       "first_failed_at": "2026-11-22T14:22:46.780934+00:00",
-      "last_failed_at": "2026-12-10T22:13:04.837884+00:00",
+      "last_failed_at": "2026-12-13T21:07:47.729714+00:00",
       "previous_pin_preserved": false
     },
     "2836": {
       "deal_id": 2836,
       "reason": "geocode_unavailable",
-      "attempts": 11,
+      "attempts": 12,
       "first_failed_at": "2026-11-25T17:01:14.996305+00:00",
-      "last_failed_at": "2026-12-10T22:13:19.880950+00:00",
+      "last_failed_at": "2026-12-13T21:08:02.877778+00:00",
       "previous_pin_preserved": false
     },
     "2841": {
       "deal_id": 2841,
       "reason": "geocode_unavailable",
-      "attempts": 9,
+      "attempts": 10,
       "first_failed_at": "2026-11-29T15:20:10.664307+00:00",
-      "last_failed_at": "2026-12-10T22:13:43.643483+00:00",
+      "last_failed_at": "2026-12-13T21:08:25.453861+00:00",
       "previous_pin_preserved": false
     }
   }
