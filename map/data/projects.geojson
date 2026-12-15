@@ -27468,11 +27468,53 @@
         "approximate": true,
         "deal_id": 2892
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.47676411769031,
+          32.48390563525404
+        ]
+      },
+      "properties": {
+        "name": "Project 1319",
+        "project_number": 1319,
+        "address_type": "city",
+        "person_id": 2658,
+        "place": "רשפים",
+        "locality_id": "437",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2893
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.846920100000006,
+          31.916687
+        ]
+      },
+      "properties": {
+        "name": "Project 1320",
+        "project_number": 1320,
+        "address_type": "city",
+        "person_id": 2659,
+        "place": "ישרש",
+        "locality_id": "828",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2894
+      }
     }
   ],
   "crm_summary": {
-    "generated_at": "2026-12-13T21:08:28.270046+00:00",
-    "deals_total": 1314,
+    "generated_at": "2026-12-15T01:05:45.430456+00:00",
+    "deals_total": 1316,
     "without_address": 3
   }
 }

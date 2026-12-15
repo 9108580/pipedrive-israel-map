@@ -1,5 +1,5 @@
 {
-  "next_project_number": 1319,
+  "next_project_number": 1321,
   "persons": {
     "9": {
       "person_id": 9,
@@ -40300,36 +40300,82 @@
       "locality_name": "קרית שמונה",
       "locality_source": "crm_raw",
       "locality_reason": ""
+    },
+    "2893": {
+      "deal_id": 2893,
+      "person_id": 2658,
+      "title": "דרור להב",
+      "project_number": 1319,
+      "address": "Reshafim, Israel",
+      "lat": 32.48390563525404,
+      "lon": 35.47676411769031,
+      "address_type": "city",
+      "city_key": "מועצה אזורית עמק המעיינות",
+      "geocode_display": "רשפים, מועצה אזורית עמק המעיינות, נפת יזרעאל, מחוז הצפון, ישראל",
+      "snapped_to_building": true,
+      "location_precision": "settlement_approximate",
+      "location_source": "osm_building",
+      "error": null,
+      "address_raw": "רשפים, Israel",
+      "address_formatted": "Reshafim, Israel",
+      "crm_locality": "Reshafim",
+      "locality_id": "437",
+      "locality_name": "רשפים",
+      "locality_source": "crm_raw",
+      "locality_reason": ""
+    },
+    "2894": {
+      "deal_id": 2894,
+      "person_id": 2659,
+      "title": "אלוני בנימין",
+      "project_number": 1320,
+      "address": "Yashresh, Israel",
+      "lat": 31.916687,
+      "lon": 34.846920100000006,
+      "address_type": "city",
+      "city_key": "ישרש",
+      "geocode_display": "ישרש, מועצה אזורית גזר, נפת רמלה, מחוז המרכז, ישראל",
+      "snapped_to_building": true,
+      "location_precision": "settlement_approximate",
+      "location_source": "osm_building",
+      "error": null,
+      "address_raw": "ישרש, Israel",
+      "address_formatted": "Yashresh, Israel",
+      "crm_locality": "Yashresh",
+      "locality_id": "828",
+      "locality_name": "ישרש",
+      "locality_source": "crm_raw",
+      "locality_reason": ""
     }
   },
   "crm_summary": {
-    "generated_at": "2026-12-13T21:08:28.270046+00:00",
-    "deals_total": 1314,
+    "generated_at": "2026-12-15T01:05:45.430456+00:00",
+    "deals_total": 1316,
     "without_address": 3
   },
   "pending_deals": {
     "2831": {
       "deal_id": 2831,
       "reason": "geocode_unavailable",
-      "attempts": 15,
+      "attempts": 16,
       "first_failed_at": "2026-11-22T14:22:46.780934+00:00",
-      "last_failed_at": "2026-12-13T21:07:47.729714+00:00",
+      "last_failed_at": "2026-12-15T01:03:29.358001+00:00",
       "previous_pin_preserved": false
     },
     "2836": {
       "deal_id": 2836,
       "reason": "geocode_unavailable",
-      "attempts": 12,
+      "attempts": 13,
       "first_failed_at": "2026-11-25T17:01:14.996305+00:00",
-      "last_failed_at": "2026-12-13T21:08:02.877778+00:00",
+      "last_failed_at": "2026-12-15T01:03:44.483619+00:00",
       "previous_pin_preserved": false
     },
     "2841": {
       "deal_id": 2841,
       "reason": "geocode_unavailable",
-      "attempts": 10,
+      "attempts": 11,
       "first_failed_at": "2026-11-29T15:20:10.664307+00:00",
-      "last_failed_at": "2026-12-13T21:08:25.453861+00:00",
+      "last_failed_at": "2026-12-15T01:04:07.035080+00:00",
       "previous_pin_preserved": false
     }
   }
