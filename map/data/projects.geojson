@@ -27615,11 +27615,74 @@
         "approximate": true,
         "deal_id": 2899
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7880292,
+          31.2583872
+        ]
+      },
+      "properties": {
+        "name": "Project 1326",
+        "project_number": 1326,
+        "address_type": "city",
+        "person_id": 2665,
+        "place": "באר שבע",
+        "locality_id": "9000",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2900
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.2480949,
+          32.8052889
+        ]
+      },
+      "properties": {
+        "name": "Project 1327",
+        "project_number": 1327,
+        "address_type": "city",
+        "person_id": 1856,
+        "place": "כפר מנדא",
+        "locality_id": "510",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2901
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6789231,
+          32.9925346
+        ]
+      },
+      "properties": {
+        "name": "Project 1328",
+        "project_number": 1328,
+        "address_type": "city",
+        "person_id": 2666,
+        "place": "קצרין",
+        "locality_id": "4100",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2902
+      }
     }
   ],
   "crm_summary": {
-    "generated_at": "2026-12-16T02:06:44.010586+00:00",
-    "deals_total": 1321,
+    "generated_at": "2026-12-16T16:55:05.954477+00:00",
+    "deals_total": 1324,
     "without_address": 3
   }
 }
