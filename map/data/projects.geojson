@@ -27510,11 +27510,116 @@
         "approximate": true,
         "deal_id": 2894
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.2388791,
+          32.901209
+        ]
+      },
+      "properties": {
+        "name": "Project 1321",
+        "project_number": 1321,
+        "address_type": "city",
+        "person_id": 2660,
+        "place": "גילון",
+        "locality_id": "1204",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2895
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.3615413,
+          32.9085938
+        ]
+      },
+      "properties": {
+        "name": "Project 1322",
+        "project_number": 1322,
+        "address_type": "city",
+        "person_id": 2661,
+        "place": "כמון",
+        "locality_id": "1201",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2896
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.77831208669961,
+          33.1342784392976
+        ]
+      },
+      "properties": {
+        "name": "Project 1323",
+        "project_number": 1323,
+        "address_type": "city",
+        "person_id": 2662,
+        "place": "מרום גולן",
+        "locality_id": "4101",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2897
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.182844649345604,
+          33.026727461374286
+        ]
+      },
+      "properties": {
+        "name": "Project 1324",
+        "project_number": 1324,
+        "address_type": "city",
+        "person_id": 2663,
+        "place": "נווה זיו",
+        "locality_id": "1314",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2898
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.2329977,
+          32.8245146
+        ]
+      },
+      "properties": {
+        "name": "Project 1325",
+        "project_number": 1325,
+        "address_type": "city",
+        "person_id": 2664,
+        "place": "מורשת",
+        "locality_id": "1178",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2899
+      }
     }
   ],
   "crm_summary": {
-    "generated_at": "2026-12-15T01:05:45.430456+00:00",
-    "deals_total": 1316,
+    "generated_at": "2026-12-16T02:06:44.010586+00:00",
+    "deals_total": 1321,
     "without_address": 3
   }
 }
