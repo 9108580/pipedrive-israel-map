@@ -1,5 +1,5 @@
 {
-  "next_project_number": 1329,
+  "next_project_number": 1332,
   "persons": {
     "9": {
       "person_id": 9,
@@ -40530,36 +40530,129 @@
       "locality_name": "קצרין",
       "locality_source": "crm_raw",
       "locality_reason": ""
+    },
+    "2905": {
+      "deal_id": 2905,
+      "person_id": 2669,
+      "title": "עדי יהוד",
+      "project_number": 1329,
+      "address": "Ein Ya'akov, Israel",
+      "lat": 33.0132394,
+      "lon": 35.230903,
+      "address_type": "city",
+      "city_key": "עין יעקב",
+      "geocode_display": "עין יעקב, נפת עכו, מחוז הצפון, 2513500, ישראל",
+      "snapped_to_building": true,
+      "location_precision": "settlement_approximate",
+      "location_source": "microsoft_footprint",
+      "error": null,
+      "address_raw": "עין יעקב, Israel",
+      "address_formatted": "Ein Ya'akov, Israel",
+      "crm_locality": "Ein Ya'akov",
+      "locality_id": "813",
+      "locality_name": "עין יעקב",
+      "locality_source": "crm_raw",
+      "locality_reason": ""
+    },
+    "2907": {
+      "deal_id": 2907,
+      "person_id": 2671,
+      "title": "אבושאח פואז",
+      "project_number": 1330,
+      "address": "Shefa-Amr, Israel",
+      "lat": 32.8071637,
+      "lon": 35.1567659,
+      "address_type": "city",
+      "city_key": "شفا عمرو",
+      "geocode_display": "شفا عمرو, נפת עכו, מחוז הצפון, ישראל",
+      "snapped_to_building": true,
+      "location_precision": "settlement_approximate",
+      "location_source": "microsoft_footprint",
+      "error": null,
+      "address_raw": "שפרעם, Israel",
+      "address_formatted": "Shefa-Amr, Israel",
+      "crm_locality": "Shefa-Amr",
+      "locality_id": "8800",
+      "locality_name": "שפרעם",
+      "locality_source": "crm_raw",
+      "locality_reason": ""
+    },
+    "2908": {
+      "deal_id": 2908,
+      "person_id": 2672,
+      "title": "סטרגולב אנג'לינה",
+      "project_number": 1331,
+      "address": "Ha-Dalya St 1, Nahariyya, Israel",
+      "lat": 32.9895996,
+      "lon": 35.0941644,
+      "address_type": "city",
+      "city_key": "נהריה",
+      "geocode_display": "נהריה, נפת עכו, מחוז הצפון, 2221201, ישראל",
+      "snapped_to_building": true,
+      "location_precision": "settlement_approximate",
+      "location_source": "microsoft_footprint",
+      "error": null,
+      "address_raw": "הדליה 1, נהריה, Israel",
+      "address_formatted": "Ha-Dalya St 1, Nahariyya, Israel",
+      "crm_locality": "Nahariyya",
+      "locality_id": "9100",
+      "locality_name": "נהריה",
+      "locality_source": "crm_raw",
+      "locality_reason": ""
     }
   },
   "crm_summary": {
-    "generated_at": "2026-12-16T16:55:05.954477+00:00",
-    "deals_total": 1324,
+    "generated_at": "2026-12-17T12:41:42.172012+00:00",
+    "deals_total": 1330,
     "without_address": 3
   },
   "pending_deals": {
     "2831": {
       "deal_id": 2831,
       "reason": "geocode_unavailable",
-      "attempts": 18,
+      "attempts": 19,
       "first_failed_at": "2026-11-22T14:22:46.780934+00:00",
-      "last_failed_at": "2026-12-16T16:54:20.151513+00:00",
+      "last_failed_at": "2026-12-17T12:40:48.435200+00:00",
       "previous_pin_preserved": false
     },
     "2836": {
       "deal_id": 2836,
       "reason": "geocode_unavailable",
-      "attempts": 15,
+      "attempts": 16,
       "first_failed_at": "2026-11-25T17:01:14.996305+00:00",
-      "last_failed_at": "2026-12-16T16:54:35.177700+00:00",
+      "last_failed_at": "2026-12-17T12:41:03.409054+00:00",
       "previous_pin_preserved": false
     },
     "2841": {
       "deal_id": 2841,
       "reason": "geocode_unavailable",
-      "attempts": 13,
+      "attempts": 14,
       "first_failed_at": "2026-11-29T15:20:10.664307+00:00",
-      "last_failed_at": "2026-12-16T16:55:02.794840+00:00",
+      "last_failed_at": "2026-12-17T12:41:26.459349+00:00",
+      "previous_pin_preserved": false
+    },
+    "2903": {
+      "deal_id": 2903,
+      "reason": "building_service_unavailable",
+      "attempts": 1,
+      "first_failed_at": "2026-12-17T12:41:36.364389+00:00",
+      "last_failed_at": "2026-12-17T12:41:36.364389+00:00",
+      "previous_pin_preserved": false
+    },
+    "2904": {
+      "deal_id": 2904,
+      "reason": "building_service_unavailable",
+      "attempts": 1,
+      "first_failed_at": "2026-12-17T12:41:36.537374+00:00",
+      "last_failed_at": "2026-12-17T12:41:36.537374+00:00",
+      "previous_pin_preserved": false
+    },
+    "2906": {
+      "deal_id": 2906,
+      "reason": "building_service_unavailable",
+      "attempts": 1,
+      "first_failed_at": "2026-12-17T12:41:38.735882+00:00",
+      "last_failed_at": "2026-12-17T12:41:38.735882+00:00",
       "previous_pin_preserved": false
     }
   }

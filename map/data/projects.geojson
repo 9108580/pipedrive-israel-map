@@ -27678,11 +27678,74 @@
         "approximate": true,
         "deal_id": 2902
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.230903,
+          33.0132394
+        ]
+      },
+      "properties": {
+        "name": "Project 1329",
+        "project_number": 1329,
+        "address_type": "city",
+        "person_id": 2669,
+        "place": "עין יעקב",
+        "locality_id": "813",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2905
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.1567659,
+          32.8071637
+        ]
+      },
+      "properties": {
+        "name": "Project 1330",
+        "project_number": 1330,
+        "address_type": "city",
+        "person_id": 2671,
+        "place": "שפרעם",
+        "locality_id": "8800",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2907
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.0941644,
+          32.9895996
+        ]
+      },
+      "properties": {
+        "name": "Project 1331",
+        "project_number": 1331,
+        "address_type": "city",
+        "person_id": 2672,
+        "place": "נהריה",
+        "locality_id": "9100",
+        "locality_status": "resolved",
+        "approximate": true,
+        "deal_id": 2908
+      }
     }
   ],
   "crm_summary": {
-    "generated_at": "2026-12-16T16:55:05.954477+00:00",
-    "deals_total": 1324,
+    "generated_at": "2026-12-17T12:41:42.172012+00:00",
+    "deals_total": 1330,
     "without_address": 3
   }
 }

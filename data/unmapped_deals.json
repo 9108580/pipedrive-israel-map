@@ -3,38 +3,62 @@
     {
       "deal_id": 2831,
       "reason": "geocode_unavailable",
-      "attempts": 18,
+      "attempts": 19,
       "first_failed_at": "2026-11-22T14:22:46.780934+00:00",
-      "last_failed_at": "2026-12-16T16:54:20.151513+00:00",
+      "last_failed_at": "2026-12-17T12:40:48.435200+00:00",
       "previous_pin_preserved": false
     },
     {
       "deal_id": 2836,
       "reason": "geocode_unavailable",
-      "attempts": 15,
+      "attempts": 16,
       "first_failed_at": "2026-11-25T17:01:14.996305+00:00",
-      "last_failed_at": "2026-12-16T16:54:35.177700+00:00",
+      "last_failed_at": "2026-12-17T12:41:03.409054+00:00",
       "previous_pin_preserved": false
     },
     {
       "deal_id": 2841,
       "reason": "geocode_unavailable",
-      "attempts": 13,
+      "attempts": 14,
       "first_failed_at": "2026-11-29T15:20:10.664307+00:00",
-      "last_failed_at": "2026-12-16T16:55:02.794840+00:00",
+      "last_failed_at": "2026-12-17T12:41:26.459349+00:00",
+      "previous_pin_preserved": false
+    },
+    {
+      "deal_id": 2903,
+      "reason": "building_service_unavailable",
+      "attempts": 1,
+      "first_failed_at": "2026-12-17T12:41:36.364389+00:00",
+      "last_failed_at": "2026-12-17T12:41:36.364389+00:00",
+      "previous_pin_preserved": false
+    },
+    {
+      "deal_id": 2904,
+      "reason": "building_service_unavailable",
+      "attempts": 1,
+      "first_failed_at": "2026-12-17T12:41:36.537374+00:00",
+      "last_failed_at": "2026-12-17T12:41:36.537374+00:00",
+      "previous_pin_preserved": false
+    },
+    {
+      "deal_id": 2906,
+      "reason": "building_service_unavailable",
+      "attempts": 1,
+      "first_failed_at": "2026-12-17T12:41:38.735882+00:00",
+      "last_failed_at": "2026-12-17T12:41:38.735882+00:00",
       "previous_pin_preserved": false
     }
   ],
-  "deferred_total": 3,
-  "generated_at": "2026-12-16T16:55:05.954477+00:00",
-  "crm_deals_total": 1324,
-  "crm_deals_mappable": 1321,
-  "map_pins": 1318,
+  "deferred_total": 6,
+  "generated_at": "2026-12-17T12:41:42.172012+00:00",
+  "crm_deals_total": 1330,
+  "crm_deals_mappable": 1327,
+  "map_pins": 1321,
   "sync": {
     "added": 3,
-    "reused": 1,
-    "skipped": 1315,
-    "failed": 3
+    "reused": 0,
+    "skipped": 1318,
+    "failed": 6
   },
   "unmapped_no_person": [
     {
